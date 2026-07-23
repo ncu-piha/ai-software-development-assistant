@@ -1,4 +1,4 @@
-from openai import OpenAI
+from langchain_groq import ChatGroq
 from config.settings import settings
 
 
@@ -8,16 +8,16 @@ class LLMService:
 
         if settings.LLM_PROVIDER == "groq":
 
-            self.client = OpenAI(
+            self.client = ChatGroq(
                 api_key=settings.GROQ_API_KEY,
-                base_url="https://api.groq.com/openai/v1"
+                model="llama-3.3-70b-versatile"
             )
 
-        elif settings.LLM_PROVIDER == "openai":
+        # elif settings.LLM_PROVIDER == "openai":
 
-            self.client = OpenAI(
-                api_key=settings.OPENAI_API_KEY
-            )
+        #     self.client = OpenAI(
+        #         api_key=settings.OPENAI_API_KEY
+        #     )
 
         else:
 
