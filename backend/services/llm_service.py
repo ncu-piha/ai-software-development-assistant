@@ -1,5 +1,5 @@
 from langchain_groq import ChatGroq
-from backend.config.settings import settings
+from config.settings import settings
 
 
 class LLMService:
