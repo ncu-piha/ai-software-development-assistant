@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from routes.health import router as health_router
+from routes.planner import router as planner_router
 
 app = FastAPI(
     title="AI Software Development Assistant",
@@ -7,6 +8,7 @@ app = FastAPI(
 )
 
 app.include_router(health_router)
+app.include_router(planner_router)
 
 
 @app.get("/")
