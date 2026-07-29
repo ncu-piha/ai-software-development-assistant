@@ -12,5 +12,7 @@ class Settings:
 
     # OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
+    MAX_RETRIES = 3
+
 
 settings = Settings()

@@ -1,0 +1,65 @@
+{
+  "project": {
+    "name": "E-Commerce",
+    "description": "Online shopping platform"
+  },
+  "tech_stack": {
+    "frontend": "Angular",
+    "backend": "FastAPI",
+    "database": "PostgreSQL"
+  },
+  "features": [
+    "Authentication",
+    "Products"
+  ],
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "title": "Create User Authentication"
+    }
+  ],
+  "files":[
+    {
+        "task_id":"TASK-001",
+        "path":"app/routes/auth.py",
+        "description":"Authentication routes",
+        "language":"python"
+    },
+    {
+        "task_id":"TASK-001",
+        "path":"app/services/auth_service.py",
+        "description":"Authentication business logic",
+        "language":"python"
+    },
+    {
+        "task_id":"TASK-001",
+        "path":"app/models/user.py",
+        "description":"User SQLAlchemy model",
+        "language":"python"
+    },
+    {
+        "task_id":"TASK-001",
+        "path":"app/schemas/auth.py",
+        "description":"Authentication schemas",
+        "language":"python"
+    },
+    {
+        "task_id":"TASK-001",
+        "path":"app/database.py",
+        "description":"Database configuration",
+        "language":"python"
+    },
+    {
+        "task_id":"TASK-001",
+        "path":"app/main.py",
+        "description":"FastAPI application entry point",
+        "language":"python"
+    },
+    {
+        "task_id":"TASK-001",
+        "path":".env",
+        "description":"Environment variables",
+        "language":"env"
+    }
+ ]
+}
