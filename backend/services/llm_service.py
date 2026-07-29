@@ -23,5 +23,7 @@ class LLMService:
 
             raise Exception("Unsupported LLM Provider")
 
+    def get_client(self):
+        return self.client
 
 llm_service = LLMService()
