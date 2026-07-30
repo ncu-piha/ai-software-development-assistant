@@ -1,7 +1,7 @@
 {
   "project": {
-    "name": "E-Commerce",
-    "description": "Online shopping platform"
+    "name": "Todo Management System",
+    "description": "A task management application to organize and track daily activities."
   },
   "tech_stack": {
     "frontend": "Angular",
@@ -9,57 +9,37 @@
     "database": "PostgreSQL"
   },
   "features": [
-    "Authentication",
-    "Products"
+    "Task Management",
+    "Categories",
+    "Task Priorities",
+    "Due Dates",
+    "Task Status",
+    "Search and Filter"
   ],
   "tasks": [
     {
-      "id": "TASK-001",
-      "title": "Create User Authentication"
+      "id": "TASK-002",
+      "title": "Create Task CRUD APIs"
+    },
+    {
+      "id": "TASK-003",
+      "title": "Implement Category Management"
+    },
+    {
+      "id": "TASK-004",
+      "title": "Add Task Priority Support"
+    },
+    {
+      "id": "TASK-005",
+      "title": "Implement Due Date Functionality"
+    },
+    {
+      "id": "TASK-006",
+      "title": "Implement Task Status Management"
+    },
+    {
+      "id": "TASK-007",
+      "title": "Implement Search and Filter APIs"
     }
-  ],
-  "files":[
-    {
-        "task_id":"TASK-001",
-        "path":"app/routes/auth.py",
-        "description":"Authentication routes",
-        "language":"python"
-    },
-    {
-        "task_id":"TASK-001",
-        "path":"app/services/auth_service.py",
-        "description":"Authentication business logic",
-        "language":"python"
-    },
-    {
-        "task_id":"TASK-001",
-        "path":"app/models/user.py",
-        "description":"User SQLAlchemy model",
-        "language":"python"
-    },
-    {
-        "task_id":"TASK-001",
-        "path":"app/schemas/auth.py",
-        "description":"Authentication schemas",
-        "language":"python"
-    },
-    {
-        "task_id":"TASK-001",
-        "path":"app/database.py",
-        "description":"Database configuration",
-        "language":"python"
-    },
-    {
-        "task_id":"TASK-001",
-        "path":"app/main.py",
-        "description":"FastAPI application entry point",
-        "language":"python"
-    },
-    {
-        "task_id":"TASK-001",
-        "path":".env",
-        "description":"Environment variables",
-        "language":"env"
-    }
- ]
+  ]
 }

@@ -82,3 +82,12 @@ class CodeValidator:
 
     # Placeholder for future enhancement
         return True, ""
+
+    @staticmethod
+    def validate_cross_file_imports(files):
+        """
+        Optional cross-file validation hook used by coder.
+        This baseline implementation is permissive.
+        """
+
+        return []

@@ -1,30 +1,24 @@
 import json
 from pathlib import Path
+import sys
 
 from .coder import CoderAgent
 
-file_path = Path(__file__).parent / "sample_input.json"
 
-with open(file_path, "r", encoding="utf-8") as f:
-    planner_json = json.load(f)
+def main():
+    planner_json = json.loads(
+        Path(__file__).with_name("sample_input.json").read_text()
+    )
 
-coder = CoderAgent()
+    coder = CoderAgent()
+    project = coder.run(planner_json)
 
-results = coder.run(planner_json)
+    print(f"Generated {len(project['files'])} files.")
 
-for result in results:
 
-    report = result["report"]
-
-    print("=" * 80)
-
-    print(f"Task ID   : {report.task_id}")
-    print(f"File      : {report.file_path}")
-    print(f"Status    : {report.status}")
-    print(f"Attempts  : {report.attempts}")
-
-    if report.errors:
-        print(f"Errors    : {report.errors}")
-
-    print()
-    
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:
+        print(f"Generation failed: {e}")
+        sys.exit(1)

@@ -14,16 +14,11 @@ class Task(BaseModel):
     id: str
     title: str
 
-class FileInfo(BaseModel):
-    task_id: str
-    path: str
-    description: str
-    language: str
+class Feature(BaseModel):
+    title: str
 
 class PlannerOutput(BaseModel):
     project: Project
     tech_stack: TechStack
     features: List[str]
     tasks: List[Task]
-    files: List[FileInfo]
-
