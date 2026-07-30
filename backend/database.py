@@ -15,7 +15,7 @@ DATABASE_URL = (
 
 engine = create_engine(DATABASE_URL)
 
-Session = sessionmaker(
+SessionLocal = sessionmaker(
     bind=engine,
     autoflush=False,
     autocommit=False
@@ -25,7 +25,7 @@ Session = sessionmaker(
 Base = declarative_base()
 
 def get_db():
-    db = Session()
+    db = SessionLocal()
     try:
         yield db
     finally:
