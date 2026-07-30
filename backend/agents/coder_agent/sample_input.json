@@ -1,0 +1,45 @@
+{
+  "project": {
+    "name": "Todo Management System",
+    "description": "A task management application to organize and track daily activities."
+  },
+  "tech_stack": {
+    "frontend": "Angular",
+    "backend": "FastAPI",
+    "database": "PostgreSQL"
+  },
+  "features": [
+    "Task Management",
+    "Categories",
+    "Task Priorities",
+    "Due Dates",
+    "Task Status",
+    "Search and Filter"
+  ],
+  "tasks": [
+    {
+      "id": "TASK-002",
+      "title": "Create Task CRUD APIs"
+    },
+    {
+      "id": "TASK-003",
+      "title": "Implement Category Management"
+    },
+    {
+      "id": "TASK-004",
+      "title": "Add Task Priority Support"
+    },
+    {
+      "id": "TASK-005",
+      "title": "Implement Due Date Functionality"
+    },
+    {
+      "id": "TASK-006",
+      "title": "Implement Task Status Management"
+    },
+    {
+      "id": "TASK-007",
+      "title": "Implement Search and Filter APIs"
+    }
+  ]
+}

@@ -24,4 +24,8 @@ class LLMService:
             raise Exception("Unsupported LLM Provider")
 
 
+    def generate(self, prompt: str) -> str:
+        response = self.client.invoke(prompt)
+        return response.content
+
 llm_service = LLMService()
